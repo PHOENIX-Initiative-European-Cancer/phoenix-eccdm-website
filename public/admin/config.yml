@@ -2,7 +2,7 @@
 # Sign in at /admin/ with a GitHub personal access token that has write access to the repo.
 backend:
   name: github
-  repo: wardweistra/phoenix-eccdm-website
+  repo: PHOENIX-Initiative-European-Cancer/phoenix-eccdm-website
   branch: main
 
 site_url: https://cancermodel.eu
