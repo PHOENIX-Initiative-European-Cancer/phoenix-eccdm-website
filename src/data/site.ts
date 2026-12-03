@@ -18,6 +18,8 @@ export const links = {
   // Open issues on the guide in HL7 Jira (filter; needs a free HL7 Jira account).
   issues: 'https://jira.hl7.org/issues/?filter=24865',
   hl7Europe: 'https://hl7europe.org/',
+  // PHOENIX company page on LinkedIn.
+  phoenixLinkedIn: 'https://www.linkedin.com/company/phoenix-hl7europe-cancer-initiative',
   contact: 'mailto:phoenix@hl7europe.org',
   calls: 'mailto:phoenix@hl7europe.org?subject=Joining%20the%20PHOENIX%20calls',
   membership: 'mailto:phoenix@hl7europe.org?subject=PHOENIX%20membership',
